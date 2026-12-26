@@ -1,0 +1,51 @@
+{
+ "competitions": {
+  "uefa.champions": {
+   "last_scoreboard": "2027-01-03"
+  },
+  "uefa.champions_qual": {
+   "last_scoreboard": "2027-01-03"
+  },
+  "uefa.europa": {
+   "last_scoreboard": "2027-01-03"
+  },
+  "uefa.europa.conf": {
+   "last_scoreboard": "2027-01-03"
+  },
+  "eng.1": {
+   "last_scoreboard": "2027-01-03"
+  },
+  "esp.1": {
+   "last_scoreboard": "2027-01-03"
+  },
+  "ita.1": {
+   "last_scoreboard": "2027-01-03"
+  },
+  "ger.1": {
+   "last_scoreboard": "2027-01-03"
+  },
+  "fra.1": {
+   "last_scoreboard": "2027-01-03"
+  },
+  "ned.1": {
+   "last_scoreboard": "2027-01-03"
+  },
+  "por.1": {
+   "last_scoreboard": "2027-01-03"
+  },
+  "tur.1": {
+   "last_scoreboard": "2027-01-03"
+  },
+  "aut.1": {
+   "last_scoreboard": "2027-01-03"
+  },
+  "nor.1": {
+   "last_scoreboard": "2027-01-03"
+  },
+  "gre.1": {
+   "last_scoreboard": "2027-01-03"
+  }
+ },
+ "fetched_at": "2026-12-26T11:02+00:00",
+ "source": "direct"
+}
